@@ -305,6 +305,12 @@ header.hero.band{padding-top:clamp(14px,2vw,22px)}
 .tcard.open .tface.rev{transform:rotateY(0) rotate(180deg)}
 .tnum{font:700 18px "Noto Serif KR",serif;letter-spacing:.1em}.tsym{font-size:64px;display:grid;place-items:center;color:#b8322a;font-variant-emoji:text}
 .tko{font:900 22px "Noto Serif KR",serif}.ten{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#5d5f66}
+.tface.s-w{--sc:#c2571a}.tface.s-c{--sc:#2c6fb3}.tface.s-s{--sc:#4a4f5c}.tface.s-p{--sc:#a87a0b}
+.tface[class*=" s-"]{border-color:var(--sc)}.tface[class*=" s-"] .tsym,.tpips{color:var(--sc)}
+.tpips{display:grid;grid-template-columns:repeat(2,auto);justify-content:center;align-content:center;gap:2px 18px;font-size:clamp(20px,6vw,26px);line-height:1.1}.tpips.one{grid-template-columns:auto}.tpips i{font-style:normal;font-variant-emoji:text}
+.tsym.court{font-size:58px;position:relative}.tsym.court small{position:absolute;right:22%;bottom:12%;font-size:22px}
+.tface.maj{background:radial-gradient(circle at 50% 42%,#fff8e1 0,#f6f4ec 60%)}
+.tsum{margin-top:16px;background:var(--card);border:2px solid #d39a1f;border-radius:14px;padding:16px 18px}.tsum h3{margin:0;font:700 19px "Noto Serif KR",serif}.tsum p{margin:8px 0 0;line-height:1.75}
 .tmean{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}.tmean h3{margin:0;font:700 18px "Noto Serif KR",serif}.tmean p{margin:6px 0 0}
 @media(prefers-reduced-motion:reduce){.tcard>span{transition:none}.cards9 a{transition:none}}
 .dragon{position:absolute;right:-6px;top:66px;width:clamp(130px,14vw,170px);aspect-ratio:1;pointer-events:none;z-index:0;animation:dfloat 6s ease-in-out infinite}
@@ -576,7 +582,9 @@ footer{font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
  <h2>타로</h2>
  <div class="form" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
   <label>궁금한 것 (선택)<input id="tq" placeholder="예: 이번 달 연애운" maxlength="40" autocomplete="off"></label>
-  <label>배열<select id="tsp"><option value="one">원 카드 · 오늘의 메시지</option><option value="three" selected>쓰리 카드 · 과거·현재·미래</option><option value="choice">양자택일 · A와 B 중에서</option></select></label>
+  <label>주제<select id="ttp"><option value="today">오늘·전반</option><option value="love">연애</option><option value="money">금전</option><option value="work">일·학업</option></select></label>
+  <label>배열<select id="tsp"><option value="one">원 카드 · 오늘의 메시지</option><option value="three" selected>쓰리 카드 · 과거·현재·미래</option><option value="choice">양자택일 · A와 B 중에서</option><option value="rel">관계 · 나·상대·흐름</option></select></label>
+  <label>카드<select id="tdk"><option value="78" selected>78장 전체</option><option value="22">메이저 22장만</option></select></label>
   <button type="button" id="tgo2">카드 섞고 뽑기</button>
  </div>
  <div id="tarotres" style="margin-top:18px"></div>
@@ -598,24 +606,24 @@ footer{font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
  <button type="button" class="ghost adm" id="adminbtn">관리자</button>
 </div></footer>
 
-<script src="lunar.js?v=202612052204"></script>
-<script src="js/core.js?v=202612052204"></script>
-<script src="js/hanja-db.js?v=202612052204"></script>
-<script src="js/reading.js?v=202612052204"></script>
-<script src="js/saju-view.js?v=202612052204"></script>
-<script src="js/match.js?v=202612052204"></script>
-<script src="js/naming.js?v=202612052204"></script>
-<script src="js/tools.js?v=202612052204"></script>
-<script src="js/analysis.js?v=202612052204"></script>
-<script src="js/detail.js?v=202612052204"></script>
-<script src="js/admin.js?v=202612052204"></script>
-<script src="js/extra-tabs.js?v=202612052204"></script>
-<script src="js/tojeong.js?v=202612052204"></script>
-<script src="js/dream.js?v=202612052204"></script>
-<script src="js/tarot.js?v=202612052204"></script>
-<script src="js/main.js?v=202612052204"></script>
-<script src="js/topbar.js?v=202612052204"></script>
-<script src="js/snap.js?v=202612052204"></script>
-<script src="js/tests.js?v=202612052204"></script>
+<script src="lunar.js?v=202612052216"></script>
+<script src="js/core.js?v=202612052216"></script>
+<script src="js/hanja-db.js?v=202612052216"></script>
+<script src="js/reading.js?v=202612052216"></script>
+<script src="js/saju-view.js?v=202612052216"></script>
+<script src="js/match.js?v=202612052216"></script>
+<script src="js/naming.js?v=202612052216"></script>
+<script src="js/tools.js?v=202612052216"></script>
+<script src="js/analysis.js?v=202612052216"></script>
+<script src="js/detail.js?v=202612052216"></script>
+<script src="js/admin.js?v=202612052216"></script>
+<script src="js/extra-tabs.js?v=202612052216"></script>
+<script src="js/tojeong.js?v=202612052216"></script>
+<script src="js/dream.js?v=202612052216"></script>
+<script src="js/tarot.js?v=202612052216"></script>
+<script src="js/main.js?v=202612052216"></script>
+<script src="js/topbar.js?v=202612052216"></script>
+<script src="js/snap.js?v=202612052216"></script>
+<script src="js/tests.js?v=202612052216"></script>
 </body>
 </html>
